@@ -1,0 +1,11 @@
+-- convertido de Natro Macro (GPL-3.0): paths/wf-pepper.ahk
+anda(42, DIREITA)
+aperta(GIRA_ESQ, 4)
+anda(45, FRENTE)
+anda(50, ESQUERDA)
+anda(49, FRENTE)
+aperta(GIRA_DIR, 2)
+anda(13.5, FRENTE)
+anda(1.5, TRAS)
+anda(10, DIREITA)
+anda(2.7, TRAS)

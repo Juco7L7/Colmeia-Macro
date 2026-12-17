@@ -1,0 +1,10 @@
+-- convertido de Natro Macro (GPL-3.0): paths/wf-sunflower.ahk
+aperta(GIRA_ESQ, 2)
+anda(13.5, DIREITA)
+anda(45, FRENTE)
+anda(2.25, TRAS)
+anda(25, FRENTE, ESQUERDA)
+anda(13.5, FRENTE)
+anda(1.5, TRAS)
+anda(10, DIREITA)
+anda(2.7, TRAS)

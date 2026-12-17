@@ -1,0 +1,10 @@
+-- convertido de Natro Macro (GPL-3.0): patterns/Slimline.ahk
+segura(TC_LR)
+caminha(( 4 * size ) + ( reps * 0.1 ) - 0.1)
+solta(TC_LR)
+segura(AFC_LR)
+caminha(8 * size)
+solta(AFC_LR)
+segura(TC_LR)
+caminha(4 * size)
+solta(TC_LR)

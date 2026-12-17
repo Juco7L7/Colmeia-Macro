@@ -1,0 +1,3 @@
+/* importar.rc — sessão FERRAMENTAS: o conversor de padrões AHK embutido no exe
+ * (core/importar.c acha ele por nome, então não briga com os IDs do colmeia.rc) */
+CONVERSOR_PADRAO RCDATA "tools/conversor_padrao.lua"

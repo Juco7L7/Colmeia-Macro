@@ -1,0 +1,27 @@
+-- convertido de Natro Macro (GPL-3.0): paths/gtp-spider.ahk
+if (metodo == "walk") then
+  vai_rampa()
+  anda(67.5, TRAS, ESQUERDA)
+  aperta(GIRA_DIR, 4)
+  anda(37.5, FRENTE)
+  anda(38, ESQUERDA, FRENTE)
+  anda(9, TRAS, DIREITA)
+else
+  vai_rampa()
+  vai_canhao()
+  segura(E)
+  espera(100)
+  solta(E)
+  segura(TRAS)
+  espera(1050)
+  aperta(ESPACO, 2)
+  espera(300)
+  solta(TRAS)
+  aperta(ESPACO)
+  aperta(GIRA_ESQ, 4)
+  espera(1500)
+  anda(20, FRENTE)
+  anda(10, FRENTE, ESQUERDA)
+  anda(10, ESQUERDA)
+  anda(9, TRAS, DIREITA)
+end

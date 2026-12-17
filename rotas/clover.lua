@@ -1,0 +1,25 @@
+-- convertido de Natro Macro (GPL-3.0): paths/gtf-clover.ahk
+if (metodo == "cannon") then
+  vai_rampa()
+  vai_canhao()
+  aperta(GIRA_ESQ, 1)
+  segura(E)
+  segura(FRENTE)
+  espera(100)
+  solta(E)
+  espera(1100)
+  aperta(ESPACO, 2)
+  solta(FRENTE)
+  espera(3767)
+  aperta(ESPACO)
+  aperta(GIRA_DIR, 1)
+  espera(1500)
+else
+  vai_rampa()
+  anda(44.75, TRAS, ESQUERDA)
+  anda(52.5, ESQUERDA)
+  anda(2.8, TRAS, DIREITA)
+  anda(7.7, TRAS)
+  anda(20.5, ESQUERDA)
+  anda(5.5, FRENTE)
+end

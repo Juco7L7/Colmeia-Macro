@@ -1,0 +1,12 @@
+-- convertido de Natro Macro (GPL-3.0): paths/gtc-wreath.ahk
+vai_rampa()
+segura(ESPACO)
+segura(DIREITA)
+espera(100)
+solta(ESPACO)
+caminha(2)
+segura(FRENTE)
+caminha(1.8)
+solta(FRENTE)
+anda(19, DIREITA)
+anda(2.5, TRAS, ESQUERDA)

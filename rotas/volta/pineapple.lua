@@ -1,0 +1,48 @@
+-- convertido de Natro Macro (GPL-3.0): paths/wf-pineapple.ahk
+anda(18, FRENTE)
+anda(31.5, DIREITA)
+anda(4, ESQUERDA)
+anda(10, TRAS)
+anda(4, DIREITA)
+aperta(GIRA_ESQ, 4)
+anda(60, FRENTE)
+anda(5.5, TRAS)
+anda(10, DIREITA)
+if (abelhas < 12) then
+  anda(12, FRENTE)
+  anda(8, DIREITA)
+  aperta(GIRA_DIR, 2)
+  segura(FRENTE)
+  segura(ESPACO)
+  espera(200)
+  solta(ESPACO)
+  solta(FRENTE)
+  anda(30, FRENTE)
+  anda(3, TRAS)
+  aperta(GIRA_ESQ, 2)
+  anda(30, FRENTE)
+  anda(4.5, TRAS)
+  anda(40.5, DIREITA)
+  anda(40.5, FRENTE)
+  anda(34.5, DIREITA)
+  anda(27, FRENTE)
+else
+  segura(ESPACO)
+  espera(50)
+  solta(ESPACO)
+  anda(4, DIREITA)
+  espera(1100)
+  segura(E)
+  espera(100)
+  solta(E)
+  espera(3000)
+  anda(34, FRENTE)
+end
+local __sw = slot
+if __sw == 3 then
+  anda(2.7, TRAS)
+else
+  anda(1.5, TRAS)
+  anda(35, DIREITA)
+  anda(2.7, TRAS)
+end

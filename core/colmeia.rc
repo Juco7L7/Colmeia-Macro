@@ -1,0 +1,6 @@
+1 ICON "colmeia.ico"
+2 RCDATA "abelha.bgra"
+1 24 "colmeia.manifest"
+3 RCDATA "rosto.tmap"
+4 RCDATA "wordmark.bgra"
+6 RCDATA "icones.bin"

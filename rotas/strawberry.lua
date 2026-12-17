@@ -1,0 +1,27 @@
+-- convertido de Natro Macro (GPL-3.0): paths/gtf-strawberry.ahk
+if (metodo == "cannon") then
+  vai_rampa()
+  vai_canhao()
+  segura(E)
+  espera(100)
+  solta(E)
+  segura(DIREITA)
+  segura(TRAS)
+  espera(700)
+  aperta(ESPACO, 2)
+  espera(1700)
+  solta(DIREITA)
+  solta(TRAS)
+  aperta(ESPACO)
+  aperta(GIRA_DIR, 2)
+  espera(2000)
+else
+  vai_rampa()
+  anda(67.5, TRAS, ESQUERDA)
+  aperta(GIRA_DIR, 4)
+  anda(31, FRENTE)
+  anda(7, FRENTE, ESQUERDA)
+  anda(33.25, ESQUERDA)
+  anda(6.75, FRENTE, ESQUERDA)
+  aperta(GIRA_ESQ, 2)
+end

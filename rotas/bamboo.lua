@@ -1,0 +1,25 @@
+-- convertido de Natro Macro (GPL-3.0): paths/gtf-bamboo.ahk
+if (metodo == "cannon") then
+  vai_rampa()
+  vai_canhao()
+  segura(E)
+  espera(100)
+  solta(E)
+  segura(ESQUERDA)
+  espera(1250)
+  aperta(ESPACO, 2)
+  espera(1000)
+  solta(ESQUERDA)
+  espera(1200)
+  aperta(ESPACO)
+  aperta(GIRA_ESQ, 2)
+  espera(2000)
+else
+  vai_rampa()
+  anda(67.5, TRAS, ESQUERDA)
+  aperta(GIRA_DIR, 4)
+  anda(23.5, FRENTE)
+  anda(31.5, FRENTE, DIREITA)
+  anda(10, DIREITA)
+  aperta(GIRA_DIR, 2)
+end

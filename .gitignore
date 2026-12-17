@@ -1,0 +1,40 @@
+# --- pessoal: nunca sobe (webhook, preferências, registros) ---
+config.ini
+tema.ini
+presets/
+logs/
+capturas/
+estado_extras.ini
+*.log
+
+# --- compilado: vai pros Releases, não pro código ---
+*.exe
+*.o
+*.dll
+*.onnx
+build/
+
+# --- dados de calibração, treino e prints do jogo (pesados e pessoais) ---
+calibracao/
+runs/
+bss/
+ai/treino/
+ai/dados/
+ai/wiki/
+ai/auto/
+ai/recortes/
+ai/buffs/barras/
+
+# --- referência local (o original está no repositório do Natro) ---
+referencia/
+
+# --- leia-me antigo (substituído pelo README.md) ---
+LEIA-ME.md
+
+# --- lixo de ferramentas ---
+__pycache__/
+*.pyc
+venv/
+.venv/
+Thumbs.db
+desktop.ini
